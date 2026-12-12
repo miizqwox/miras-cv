@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f3f5fa">
+  <meta name="description" content="Academic CV and engineering project portfolio of Miras Kairbayev.">
+  <title>Miras Kairbayev | Academic CV</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip">Skip to content</a>
+  <header class="top">
+    <div class="shell top-row">
+      <a href="#top" class="brand" aria-label="Miras Kairbayev"><span class="monogram" aria-hidden="true">MK</span><span class="brand-name">Miras Kairbayev</span></a>
+      <nav class="nav" aria-label="CV sections" data-aria-i="nav">
+        <a href="#education" data-i="navEducation">Education</a>
+        <a href="#project" data-i="navProject">Project</a>
+        <a href="#achievements" data-i="navAwards">Achievements</a>
+        <a href="#skills" data-i="navSkills">Skills</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language" role="group" aria-label="Language" data-aria-i="language">
+          <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+          <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+        </div>
+        <button class="button compact print-trigger" type="button" data-print data-i="print">Print CV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" id="top" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="overline" data-i="academic">Academic CV</p>
+        <h1 id="name"><span data-i="first">Miras</span> <span data-i="last">Kairbayev</span></h1>
+        <p class="hero-major" data-i="major">Mechanical engineering</p>
+        <p class="hero-meta" data-i="schoolShort">Grade 11 · Kokshetau Bilim-Innovation Lyceum</p>
+        <p class="intro" data-i="intro">I use math to investigate engineering questions. For my school research project, I compared five nozzle geometries and built 3D models in Onshape.</p>
+        <div class="hero-actions">
+          <button class="button primary" type="button" data-present data-i="present">Presentation mode</button>
+          <a class="button secondary" href="#project" data-i="seeProject">View my project</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-figure-head">
+          <span data-i="heroCaption">3D model in Onshape</span>
+          <span class="ar-label">AR = 6</span>
+        </div>
+        <img src="nozzle-ar6.png" alt="Onshape model of a de Laval nozzle with a wide exit" data-alt-i="heroAlt" width="940" height="666" fetchpriority="high">
+        <figcaption><span data-i="nozzle">de Laval nozzle</span><span data-i="schoolProject">School research project</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="score-band" aria-label="Exam scores" data-aria-i="scores">
+      <dl class="shell scores">
+        <div><dt>SAT</dt><dd>1470<span data-i="satNote">790 Math</span></dd></div>
+        <div><dt>AP Calculus BC</dt><dd>5<span data-i="apNote">out of 5</span></dd></div>
+        <div><dt>IELTS Academic</dt><dd>7.0<span data-i="ieltsNote">Overall</span></dd></div>
+      </dl>
+    </div>
+
+    <section class="shell block" id="education" aria-labelledby="education-h">
+      <div class="section-heading">
+        <p class="overline" data-i="navEducation">Education</p>
+        <h2 id="education-h" data-i="educationTitle">School and exams</h2>
+      </div>
+      <div class="education-grid">
+        <article class="panel">
+          <h3 data-i="school">Kokshetau Bilim-Innovation Lyceum</h3>
+          <p class="muted" data-i="schoolLocation">Grade 11 · Kokshetau, Kazakhstan</p>
+          <dl class="grades">
+            <div><dt data-i="grade9">Grade 9</dt><dd data-i="gpa9">4.60 / 5</dd></div>
+            <div><dt data-i="grade10">Grade 10</dt><dd data-i="gpa10">4.75 / 5</dd></div>
+            <div><dt data-i="grade11">Grade 11 · Term 1</dt><dd data-i="gpa11">4.60 / 5</dd></div>
+          </dl>
+        </article>
+        <article class="panel">
+          <h3 data-i="ieltsDetail">IELTS Academic breakdown</h3>
+          <dl class="bands">
+            <div><dt data-i="listening">Listening</dt><dd>8.0</dd></div>
+            <div><dt data-i="reading">Reading</dt><dd>7.5</dd></div>
+            <div><dt data-i="writing">Writing</dt><dd>6.0</dd></div>
+            <div><dt data-i="speaking">Speaking</dt><dd>6.0</dd></div>
+          </dl>
+          <p class="small muted" data-i="apStory">For AP Calculus BC, I worked through practice exams and reviewed my mistakes weekly with my math teacher.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="project-block" id="project" aria-labelledby="project-h">
+      <div class="shell block">
+        <div class="section-heading">
+          <p class="overline" data-i="schoolProject">School research project</p>
+          <h2 id="project-h" data-i="projectTitle">How does air pressure change nozzle thrust?</h2>
+        </div>
+        <div class="project-grid">
+          <div class="project-copy">
+            <p class="project-intro" data-i="projectIntro">I spent three months comparing five exit-to-throat area ratios to see which geometry gave the highest predicted thrust as ambient pressure fell.</p>
+            <dl class="project-facts">
+              <div><dt data-i="method">What I did</dt><dd data-i="methodText">I used Python with AI assistance to calculate thrust and check the numerical solution. In Onshape I revolved a 2D profile and created five variants.</dd></div>
+              <div><dt data-i="result">What I found</dt><dd data-i="resultText">At sea level, AR = 2 led with 12.55 kN. In a vacuum, AR = 6 led with 16.04 kN. The pressure contribution to thrust explains the change.</dd></div>
+              <div><dt data-i="limit">Model limits</dt><dd data-i="limitText">These are predictions from an ideal flow model. I did not test a physical nozzle or verify its structural strength.</dd></div>
+            </dl>
+          </div>
+          <figure class="comparison">
+            <div class="comparison-head">
+              <div>
+                <h3 data-i="compare">Compare the geometries</h3>
+                <p class="small muted" data-i="definition">AR = exit area ÷ throat area</p>
+              </div>
+              <div class="segmented" role="group" aria-label="Area ratio" data-aria-i="areaRatio">
+                <button type="button" data-ratio="2" aria-pressed="true">AR 2</button>
+                <button type="button" data-ratio="6" aria-pressed="false">AR 6</button>
+              </div>
+            </div>
+            <div class="comparison-image">
+              <img id="comparison-img" src="nozzle-ar2.png" width="938" height="670" alt="Onshape model for area ratio 2" loading="lazy">
+            </div>
+            <figcaption class="comparison-data" aria-live="polite">
+              <div><span data-i="sea">Sea level</span><strong><span id="sea-thrust">12.55</span> <span data-i="kN">kN</span></strong></div>
+              <div><span data-i="vacuum">Vacuum</span><strong><span id="vacuum-thrust">14.58</span> <span data-i="kN">kN</span></strong></div>
+            </figcaption>
+          </figure>
+        </div>
+        <details class="disclosure chart-details">
+          <summary data-i="showChart">See the results for all five geometries</summary>
+          <figure class="chart">
+            <img src="thrust-chart.png" width="1944" height="837" loading="lazy" alt="Predicted thrust decreases with higher ambient pressure for all five geometries. The leading area ratio changes at 18.2, 25.0, 37.4 and 66.1 kPa." data-alt-i="chartAlt">
+            <figcaption data-i="chartCaption">At 20 kPa, the two leading geometries differed by just 17.9 N in the model.</figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
+
+    <section class="shell block" id="achievements" aria-labelledby="achievements-h">
+      <div class="section-heading">
+        <p class="overline" data-i="navAwards">Achievements</p>
+        <h2 id="achievements-h" data-i="achievementsTitle">Olympiads and football</h2>
+      </div>
+      <div class="education-grid">
+        <article class="panel">
+          <h3 data-i="academicActivities">Academic activities</h3>
+          <ul class="records">
+            <li><strong data-i="nationalMath">Republican Mathematics Olympiad</strong><span data-i="nationalMathDetail">Participant</span></li>
+            <li><strong data-i="euler">Euler Mathematics Olympiad</strong><span data-i="eulerDetail">Advanced past the regional stage</span></li>
+            <li><strong data-i="yasinski">Yasinski Geometry Olympiad</strong><span data-i="yasinskiDetail">Participant · 2026</span></li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3 data-i="football">Football</h3>
+          <ul class="records">
+            <li><strong data-i="regionalFootball">Regional school futsal tournament</strong><span data-i="regionalFootballDetail">2nd place with my team · 2023</span></li>
+            <li><strong data-i="nauryz">Nauryz Republican Football Tournament</strong><span data-i="nauryzDetail">1st place with my team · Petropavl · 2021</span></li>
+            <li><strong data-i="taraz">Republican football tournament in Taraz</strong><span data-i="tarazDetail">1st place with Okzhetpes · 2019</span></li>
+          </ul>
+          <details class="disclosure extra-awards">
+            <summary data-i="moreAwards">Other football awards</summary>
+            <ul class="records">
+              <li><strong data-i="youthFootball">Youth football tournament for Children’s Day</strong><span data-i="youthFootballDetail">1st place with my team · 2022</span></li>
+              <li><strong data-i="cityFootball">Kokshetau school futsal competition</strong><span data-i="cityFootballDetail">1st place with my team · Grades 5–6 · 2021</span></li>
+              <li><strong data-i="openFootball">Kokshetau open youth football tournament</strong><span data-i="openFootballDetail">1st place with my team · 2021</span></li>
+            </ul>
+          </details>
+        </article>
+      </div>
+      <p class="recognition muted" data-i="schoolRecognition">School recognition · Certificate of appreciation for participation and achievements in school and class activities · Grade 6</p>
+    </section>
+
+    <section class="skills-block" id="skills" aria-labelledby="skills-h">
+      <div class="shell block">
+        <div class="section-heading">
+          <p class="overline" data-i="navSkills">Skills</p>
+          <h2 id="skills-h" data-i="skillsTitle">What I use and what I want to learn</h2>
+        </div>
+        <div class="skills-grid">
+          <dl class="tools">
+            <div><dt>Python</dt><dd data-i="pythonSkill">Numerical calculations, cross-checking results and plotting</dd></div>
+            <div><dt>Onshape</dt><dd data-i="cadSkill">Parametric 3D modelling from a 2D sketch</dd></div>
+            <div><dt data-i="math">Mathematics</dt><dd data-i="mathSkill">Calculus, geometry and number theory</dd></div>
+            <div><dt data-i="english">English</dt><dd data-i="englishSkill">IELTS Academic 7.0 overall</dd></div>
+          </dl>
+          <article class="goal">
+            <h3 data-i="goal">Academic goal</h3>
+            <p data-i="goalText">I want to study mechanical engineering to understand how materials, loads and manufacturing constraints shape a design. Later, I hope to specialise in aerospace engineering.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span data-i="footerName">Miras Kairbayev</span><a href="#top" data-i="backTop">Back to top</a></footer>
+
+  <dialog id="presentation" aria-labelledby="slide-title">
+    <div class="deck">
+      <header class="deck-head">
+        <p class="overline" data-i="present">Presentation mode</p>
+        <button class="button compact" type="button" data-close-deck data-i="close">Close</button>
+      </header>
+      <div class="slide" aria-live="polite">
+        <div class="slide-copy">
+          <h2 id="slide-title" tabindex="-1"></h2>
+          <p id="slide-text"></p>
+          <ul id="slide-points"></ul>
+        </div>
+        <figure id="slide-figure" hidden><img src="nozzle-ar6.png" alt="Onshape model of a de Laval nozzle with a wide exit" data-alt-i="heroAlt" width="940" height="666"></figure>
+      </div>
+      <div class="deck-footer">
+        <span id="slide-progress"></span>
+        <div>
+          <button class="button compact" type="button" data-previous data-i="previous">Previous</button>
+          <button class="button primary compact" type="button" data-next data-i="next">Next</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
